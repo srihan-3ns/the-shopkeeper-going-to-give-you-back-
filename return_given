@@ -1,0 +1,6 @@
+total_packets=9
+cost_of_each_packet=1.49
+total_dollars=20
+total_cost_packet=total_packets*cost_of_each_packet
+return_given = total_dollars-total_cost_packet
+print(return_given)
